@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEYS CONSULT — SEYS GROUP</title>
+<meta name="description" content="SEYS CONSULT — Former, gérer, accompagner. Seys Consult est le pôle conseil du groupe : nous formons, structurons et accompagnons les entreprises et les entrepreneurs, de la création de la société jusqu'à la gestion quotidienne des ressources humaines et de la comptabilité.">
+<link rel="icon" type="image/svg+xml" href="../assets/svg/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { nuit:'#0F2E4B', bleu:'#1E5FA8', turquoise:'#0CCBDA', ambre:'#F5B31B', gris:'#A9A9A9', cyan:'#9CFDFD', texte:'#1B2A3A', doux:'#5A6878', fond:'#EAF1FA' },
+    fontFamily: { sans: ['Poppins','system-ui','sans-serif'] },
+    boxShadow: { soft:'0 20px 60px -24px rgba(15,46,75,.35)' }
+  } }
+}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-blanc antialiased">
+
+<a href="../index.html" class="fixed top-4 left-4 z-[60] hidden lg:inline-flex items-center gap-1.5 rounded-full bg-nuit/80 hover:bg-nuit text-white text-sm font-medium px-4 py-2 backdrop-blur transition-colors">← Accueil</a>
+
+<!-- ══════════ HERO BANDEAU ══════════ -->
+<section class="entity-hero relative overflow-hidden bg-nuit text-white">
+  <div class="hero-grid"></div>
+  <div class="hero-orb a" data-depth="0.35"></div>
+  <div class="hero-orb b" data-depth="0.55"></div>
+  <div class="container-seys relative z-[2] py-24 md:py-32">
+    <p class="section-tag"><span class="dot"></span> SEYS GROUP · ENTITÉ</p>
+    <h1 class="entity-name font-display mt-6 leading-none" style="color:#1E5FA8">SEYS CONSULT</h1>
+    <p class="entity-tagline mt-7 text-xl md:text-2xl text-white/85 font-light max-w-2xl">Former, gérer, accompagner</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="../index.html#contact" class="btn-primary inline-flex items-center gap-2">Nous contacter <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      <a href="tel:+261344192443" class="inline-flex items-center gap-2 rounded-full border border-white/25 text-white px-7 py-3.5 font-semibold transition-all hover:bg-white/10 hover:-translate-y-0.5"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h.4a2 2 0 0 1 1.9 1.4l.8 3.2a2 2 0 0 1-.5 1.9L9.6 11.7a16 16 0 0 0 2.7 2.7l1.2-1.2a2 2 0 0 1 1.9-.5l3.2.8a2 2 0 0 1 1.4 1.9v.4A3.5 3.5 0 0 1 15.5 19 17 17 0 0 1 5 8.5Z"/></svg> +261 34 41 924 43</a>
+    </div>
+    <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-[0.72rem] uppercase tracking-[0.2em] text-white/50">
+      <span class="inline-flex items-center gap-2"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Lot IM 43 A Anjomakely, Antananarivo</span>
+      <span class="inline-flex items-center gap-2"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg> seys@seys.mg</span>
+    </div>
+  </div>
+</section>
+
+<main>
+<!-- ══════════ PRÉSENTATION ══════════ -->
+<section class="container-seys py-16 md:py-20">
+  <div class="grid gap-12 md:grid-cols-[1fr_1.4fr] items-start">
+    <div class="reveal">
+      <p class="section-tag text-bleu"><span class="dot"></span> Présentation</p>
+      <h2 class="font-display text-3xl md:text-4xl mt-4 text-texte">Le pôle<br>SEYS CONSULT</h2>
+    </div>
+    <div class="reveal">
+      <p class="text-lg leading-relaxed text-doux font-light">Seys Consult est le pôle conseil du groupe : nous formons, structurons et accompagnons les entreprises et les entrepreneurs, de la création de la société jusqu'à la gestion quotidienne des ressources humaines et de la comptabilité.</p>
+      <p class="mt-5 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold" style="background:#1E5FA81A;color:#1E5FA8">Sous le groupe SEYS · Antananarivo</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ACTIVITÉS ══════════ -->
+<section class="bg-fond/60 border-y border-gris/20 py-16 md:py-20">
+  <div class="container-seys">
+    <div class="reveal flex flex-wrap items-end justify-between gap-6 mb-10">
+      <div>
+        <p class="section-tag text-bleu"><span class="dot"></span> Nos activités</p>
+        <h2 class="font-display text-3xl md:text-4xl mt-4 text-texte">Ce que nous faisons</h2>
+      </div>
+      <p class="max-w-md text-sm text-doux">6 activités principales, pensées pour votre structure.</p>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">01</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Formation en consultance</h3>
+          <p class="text-sm leading-relaxed text-doux">Programmes de formation pour développer l'expertise de vos équipes et de vos futurs consultants.</p>
+        </article>
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 2.9-5.5 6.5-5.5s6.5 2 6.5 5.5M16 5.5a3.5 3.5 0 0 1 0 5.5M18.5 14.6c2 .9 3 2.2 3 3.9"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">02</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Gestion RH</h3>
+          <p class="text-sm leading-relaxed text-doux">Contrats de travail, paie, recrutement, formation et conformité au Code du travail.</p>
+        </article>
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 6.5h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">03</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Gestion comptable</h3>
+          <p class="text-sm leading-relaxed text-doux">Tenue de comptabilité, suivi des opérations et appui à vos obligations déclaratives.</p>
+        </article>
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16M15 9h3.5a1.5 1.5 0 0 1 1.5 1.5V21M2.5 21h19M7 7h3M7 10.5h3M7 14h3"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">04</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Création d'entreprise</h3>
+          <p class="text-sm leading-relaxed text-doux">Du montage du projet aux formalités : nous vous guidons pas à pas.</p>
+        </article>
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.6 4.9-4.9 2.6 2.6-4.9z"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">05</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Conseil & accompagnement</h3>
+          <p class="text-sm leading-relaxed text-doux">Stratégie d'entreprise, organisation et pilotage : un regard expert à vos côtés.</p>
+        </article>
+        <article class="reveal card-tile reveal-inner rounded-2xl border border-gris/20 bg-white p-6 flex flex-col gap-4 shadow-soft">
+          <div class="flex items-center gap-4">
+            <span class="grid place-items-center w-14 h-14 rounded-2xl" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.6A5.2 5.2 0 0 1 12 6.3a5.2 5.2 0 0 1 9.3 5.1C19.5 16.4 12 21 12 21Z"/></svg></span>
+            <span class="font-display text-3xl leading-none" style="color:#1E5FA8">06</span>
+          </div>
+          <h3 class="font-semibold text-lg text-texte">Commissionnaire & intermédiation</h3>
+          <p class="text-sm leading-relaxed text-doux">Nous négocions, mettons en relation et sécurisons vos transactions commerciales.</p>
+        </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ POURQUOI ══════════ -->
+<section class="container-seys py-16 md:py-24">
+  <div class="reveal max-w-3xl">
+    <p class="section-tag text-bleu"><span class="dot"></span> Pourquoi nous choisir</p>
+    <h2 class="font-display text-3xl md:text-4xl mt-4 text-texte">Le meilleur du groupe</h2>
+  </div>
+  <div class="reveal mt-10 grid gap-6 md:grid-cols-3">
+    
+        <div class="reveal flex items-start gap-4">
+          <span class="grid place-items-center w-10 h-10 shrink-0 rounded-full" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+          <p class="pt-1.5 font-medium text-texte">Expertise RH & compta au service de votre structure</p>
+        </div>
+        <div class="reveal flex items-start gap-4">
+          <span class="grid place-items-center w-10 h-10 shrink-0 rounded-full" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+          <p class="pt-1.5 font-medium text-texte">Accompagnement de A à Z</p>
+        </div>
+        <div class="reveal flex items-start gap-4">
+          <span class="grid place-items-center w-10 h-10 shrink-0 rounded-full" style="background:#1E5FA8;color:#FFFFFF"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+          <p class="pt-1.5 font-medium text-texte">Un interlocuteur unique et disponible</p>
+        </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ══════════ -->
+<section class="container-seys pb-16 md:pb-24">
+  <div class="reveal rounded-3xl overflow-hidden relative" style="background:linear-gradient(135deg,#1E5FA8,#1E5FA8DD)">
+    <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full opacity-20" style="background:#fff"></div>
+    <div class="relative p-8 md:p-12 text-center" style="color:#FFFFFF">
+      <h2 class="font-display text-2xl md:text-3xl">Un projet, une demande ?</h2>
+      <p class="mt-3 text-sm opacity-85 max-w-lg mx-auto">Parlons de vos besoins — ce groupe vous accompagne du premier contact à la mise en œuvre.</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-4">
+        <a href="../index.html#contact" class="inline-flex items-center gap-2 rounded-full bg-nuit text-white font-semibold px-7 py-3.5 transition-all hover:-translate-y-0.5 hover:shadow-xl">Nous contacter <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <a href="tel:+261344192443" class="inline-flex items-center gap-2 rounded-full border-2 font-semibold px-7 py-3.5 transition-all hover:-translate-y-0.5" style="border-color:#FFFFFF;color:#FFFFFF"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h.4a2 2 0 0 1 1.9 1.4l.8 3.2a2 2 0 0 1-.5 1.9L9.6 11.7a16 16 0 0 0 2.7 2.7l1.2-1.2a2 2 0 0 1 1.9-.5l3.2.8a2 2 0 0 1 1.4 1.9v.4A3.5 3.5 0 0 1 15.5 19 17 17 0 0 1 5 8.5Z"/></svg> +261 34 41 924 43</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ AUTRES ENTITÉS ══════════ -->
+<section class="container-seys pb-20 md:pb-24">
+  <p class="section-tag text-bleu text-center mb-8"><span class="dot"></span> Nos univers</p>
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    
+        <a class="reveal entity-link group flex items-center gap-4 rounded-2xl border border-gris/25 bg-white p-5 hover:-translate-y-1 transition-all" href="arise-center.html" style="box-shadow:0 12px 30px -18px rgba(15,46,75,.3)">
+          <span class="grid place-items-center w-12 h-12 rounded-xl shrink-0 transition-transform group-hover:scale-110" style="background:#22A6B3;color:#0F2E4B"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#0F2E4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg></span>
+          <span><span class="block text-[0.62rem] font-bold tracking-[0.22em]" style="color:#22A6B3">ARISE CENTER</span><span class="block font-semibold text-texte leading-snug">Révélez le leader qui est en vous</span></span>
+          <span class="ml-auto text-gris transition-all group-hover:translate-x-1 group-hover:text-ambre"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+        </a>
+        <a class="reveal entity-link group flex items-center gap-4 rounded-2xl border border-gris/25 bg-white p-5 hover:-translate-y-1 transition-all" href="seys-it.html" style="box-shadow:0 12px 30px -18px rgba(15,46,75,.3)">
+          <span class="grid place-items-center w-12 h-12 rounded-xl shrink-0 transition-transform group-hover:scale-110" style="background:#4A5FD0;color:#FFFFFF"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="4.5" cy="18" r="2.5"/><circle cx="19.5" cy="18" r="2.5"/><path d="M12 7.5 5.5 15.7M12 7.5l6.5 8.2M7 18h10"/></svg></span>
+          <span><span class="block text-[0.62rem] font-bold tracking-[0.22em]" style="color:#4A5FD0">SEYS IT</span><span class="block font-semibold text-texte leading-snug">Le numérique, simplement</span></span>
+          <span class="ml-auto text-gris transition-all group-hover:translate-x-1 group-hover:text-ambre"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+        </a>
+        <a class="reveal entity-link group flex items-center gap-4 rounded-2xl border border-gris/25 bg-white p-5 hover:-translate-y-1 transition-all" href="seys-logistique.html" style="box-shadow:0 12px 30px -18px rgba(15,46,75,.3)">
+          <span class="grid place-items-center w-12 h-12 rounded-xl shrink-0 transition-transform group-hover:scale-110" style="background:#E8962A;color:#0F2E4B"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#0F2E4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13 5.5 7.5A2 2 0 0 1 7.4 6h9.2a2 2 0 0 1 1.9 1.5L20 13M3 13h18v5h-2.5M3 13v5h2.5M3 18h2m14 0h2M5.5 18a1.5 1.5 0 1 0 0 .01M18.5 18a1.5 1.5 0 1 0 0 .01"/></svg></span>
+          <span><span class="block text-[0.62rem] font-bold tracking-[0.22em]" style="color:#E8962A">SEYS LOGISTIQUE</span><span class="block font-semibold text-texte leading-snug">Vos déplacements, sans souci</span></span>
+          <span class="ml-auto text-gris transition-all group-hover:translate-x-1 group-hover:text-ambre"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+        </a>
+        <a class="reveal entity-link group flex items-center gap-4 rounded-2xl border border-gris/25 bg-white p-5 hover:-translate-y-1 transition-all" href="seys-solar.html" style="box-shadow:0 12px 30px -18px rgba(15,46,75,.3)">
+          <span class="grid place-items-center w-12 h-12 rounded-xl shrink-0 transition-transform group-hover:scale-110" style="background:#F5B31B;color:#0F2E4B"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#0F2E4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+          <span><span class="block text-[0.62rem] font-bold tracking-[0.22em]" style="color:#F5B31B">SEYS SOLAR</span><span class="block font-semibold text-texte leading-snug">L'énergie du soleil, à votre service</span></span>
+          <span class="ml-auto text-gris transition-all group-hover:translate-x-1 group-hover:text-ambre"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+        </a>
+  </div>
+</section>
+</main>
+
+<footer class="bg-nuit text-white/80 pt-16 pb-8">
+  <div class="container-seys grid gap-12 md:grid-cols-[1.2fr_1fr_1fr]">
+    <div>
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <svg viewBox="-2 -2 124 52" class="h-10 w-auto" aria-hidden="true"><path d="M34 24 C34 10 56 10 60 24 C64 10 114 10 118 24 C114 38 64 38 60 24 C56 38 34 38 34 24 Z" stroke="#0CCBDA" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+        <span class="font-display text-xl text-white leading-none">seys <span class="text-turquoise">group</span></span>
+      </a>
+      <p class="mt-5 text-sm leading-relaxed text-white/60 font-light max-w-xs">Conseil, formation, informatique, mobilité et énergie solaire. Un seul groupe, un seul interlocuteur, à Antananarivo.</p>
+      <p class="mt-5 text-xs text-white/40 leading-relaxed">NIF 3020265527 · STAT 70202 11 2026 0 11592</p>
+    </div>
+    <div>
+      <p class="text-[0.7rem] font-bold uppercase tracking-[0.22em] text-turquoise">Navigation</p>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="../index.html#qui-sommes-nous" class="hover:text-white transition-colors">Qui sommes-nous</a></li>
+        <li><a href="../index.html#univers" class="hover:text-white transition-colors">Nos univers</a></li>
+        <li><a href="../index.html#entites" class="hover:text-white transition-colors">Nos entités</a></li>
+        <li><a href="../espace-membre.html" class="hover:text-white transition-colors">Espace membre</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[0.7rem] font-bold uppercase tracking-[0.22em] text-turquoise">Nous joindre</p>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li>Lot IM 43 A Anjomakely<br>Antananarivo, Madagascar</li>
+        <li><a href="tel:+261344192443" class="hover:text-white transition-colors">+261 34 41 924 43</a><br><a href="tel:+261360876283" class="hover:text-white transition-colors">+261 36 08 762 83</a></li>
+        <li><a href="mailto:seys@seys.mg" class="hover:text-white transition-colors">seys@seys.mg</a></li>
+        <li><a href="https://wa.me/261344192443" target="_blank" rel="noopener" class="hover:text-white transition-colors">WhatsApp +261 34 41 924 43</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container-seys mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-white/45">
+    <p>© 2026 SEYS GROUP. Tous droits réservés.</p>
+    <div class="flex items-center gap-5">
+      <a href="../index.html" class="hover:text-white transition-colors">Mentions légales</a>
+      <a href="../index.html" class="hover:text-white transition-colors">Politique de confidentialité</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- bouton retour en haut -->
+<button id="back-top" aria-label="Retour en haut" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-ambre text-nuit shadow-[0_10px_30px_-8px_rgba(245,179,27,.7)] grid place-items-center opacity-0 pointer-events-none transition-all duration-300">
+  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+</button>
+
+<!-- toast -->
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] max-w-md w-[92%] rounded-2xl border bg-white/95 backdrop-blur px-5 py-3.5 text-center text-sm font-medium opacity-0 -translate-y-3 pointer-events-none transition-all duration-300 shadow-soft"></div>
+
+<script src="../assets/js/main.js"></script>
+<script>
+if (window.gsap && window.ScrollTrigger && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.fromTo('.entity-hero .section-tag', {y:24, opacity:0}, {y:0, opacity:1, duration:.8, ease:'power3.out', delay:.15});
+  gsap.fromTo('.entity-name', {y:40, opacity:0}, {y:0, opacity:1, duration:1, ease:'power3.out', delay:.3});
+  gsap.fromTo('.entity-tagline', {y:30, opacity:0}, {y:0, opacity:1, duration:.9, ease:'power3.out', delay:.5});
+}
+</script>
+</body>
+</html>
