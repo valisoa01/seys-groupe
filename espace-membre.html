@@ -24,6 +24,12 @@ tailwind.config = {
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 </head>
 <body class="bg-blanc antialiased">
+  <div id="preloader" aria-hidden="true">
+  <div class="pl-logo">seys <span>group</span></div>
+  <div class="pl-bar"><i id="pl-fill"></i></div>
+</div>
+<div id="scroll-progress"></div>
+<div id="cursor-glow" aria-hidden="true"></div>
 
 <header class="nav fixed top-0 inset-x-0 z-50">
   <div class="container-seys flex items-center justify-between py-3">

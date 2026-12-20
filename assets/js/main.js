@@ -148,4 +148,76 @@
       window.showToast && window.showToast('Merci ! Votre demande a bien été envoyée. Nous revenons vers vous sous 24 h.');
     });
   }
+    /* ---------- preloader + barre de progression + lueur curseur ---------- */
+  const pre = document.getElementById('preloader');
+  if (pre) {
+    const fill = document.getElementById('pl-fill');
+    let p = 0;
+    const tick = setInterval(() => {
+      p = Math.min(100, p + 8 + Math.random() * 14);
+      if (fill) fill.style.width = p + '%';
+      if (p >= 100) {
+        clearInterval(tick);
+        setTimeout(() => pre.classList.add('done'), 250);
+      }
+    }, 90);
+  }
+  const prog = document.getElementById('scroll-progress');
+  if (prog) {
+    const onProg = () => {
+      const h = document.documentElement;
+      prog.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    };
+    window.addEventListener('scroll', onProg, {passive:true}); onProg();
+  }
+  const glow = document.getElementById('cursor-glow');
+  if (glow && !reduceMotion && matchMedia('(pointer:fine)').matches) {
+    let gx = innerWidth/2, gy = innerHeight/2, tx = gx, ty = gy;
+    addEventListener('mousemove', e => { tx = e.clientX; ty = e.clientY; }, {passive:true});
+    (function loop(){
+      gx += (tx - gx) * .08; gy += (ty - gy) * .08;
+      glow.style.transform = `translate(${gx - 260}px, ${gy - 260}px)`;
+      requestAnimationFrame(loop);
+    })();
+  }
+
+  /* ---------- entrée cinématique du hero ---------- */
+  if (hasGsap && !reduceMotion) {
+    const tl = gsap.timeline({defaults:{ease:'power3.out'}});
+    tl.fromTo('.nav', {y:-40, opacity:0}, {y:0, opacity:1, duration:.8}, .2)
+      .fromTo('.hero .section-tag', {y:24, opacity:0}, {y:0, opacity:1, duration:.7}, .4)
+      .fromTo('.hero h1', {y:60, opacity:0, filter:'blur(8px)'}, {y:0, opacity:1, filter:'blur(0px)', duration:1.1}, .55)
+      .fromTo('.hero .section-lead', {y:30, opacity:0}, {y:0, opacity:1, duration:.8}, .8)
+      .fromTo('.hero .btn-primary, .hero .btn-ghost', {y:24, opacity:0}, {y:0, opacity:1, stagger:.12, duration:.7}, .95)
+      .fromTo('.hero-chip', {scale:.6, opacity:0}, {scale:1, opacity:1, stagger:.1, duration:.8, ease:'back.out(1.7)'}, 1);
+  }
+
+  /* ---------- parallax au scroll (GSAP ScrollTrigger) ---------- */
+  if (hasGsap && !reduceMotion && window.ScrollTrigger) {
+    gsap.utils.toArray('.hero-content').forEach(el => {
+      gsap.to(el, {
+        yPercent: 18, opacity: .25, ease: 'none',
+        scrollTrigger: {trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true}
+      });
+    });
+    gsap.utils.toArray('#entites .card-3d, #qui-sommes-nous .reveal').forEach((el, i) => {
+      gsap.fromTo(el, {y: 60, opacity: 0}, {
+        y: 0, opacity: 1, duration: .9, ease: 'power3.out', delay: (i % 5) * .08,
+        scrollTrigger: {trigger: el, start: 'top 88%', once: true}
+      });
+    });
+  }
+
+  /* ---------- boutons magnétiques ---------- */
+  if (!reduceMotion && matchMedia('(pointer:fine)').matches) {
+    document.querySelectorAll('.btn-primary, .btn-ghost').forEach(btn => {
+      btn.addEventListener('mousemove', e => {
+        const r = btn.getBoundingClientRect();
+        btn.style.transform = `translate(${(e.clientX-r.left-r.width/2)*.18}px, ${(e.clientY-r.top-r.height/2)*.3}px)`;
+      });
+      btn.addEventListener('mouseleave', () => btn.style.transform = '');
+    });
+  }
 })();
+
+
