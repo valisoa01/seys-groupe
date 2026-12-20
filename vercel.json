@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "seys-group",
+  "framework": null,
+  "builds": [
+    { "src": "*.html", "use": "@vercel/static" },
+    { "src": "entities/*.html", "use": "@vercel/static" },
+    { "src": "assets/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/assets/(.*)", "headers": { "cache-control": "public, max-age=31536000, immutable" }, "dest": "/assets/$1" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

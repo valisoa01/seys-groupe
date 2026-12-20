@@ -1,0 +1,43 @@
+name: CI/CD - Déploiement Vercel
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ci:
+    name: Intégration continue
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout du code
+        uses: actions/checkout@v4
+
+      - name: Vérifier les fichiers critiques
+        run: |
+          test -f index.html && echo "✓ index.html présent" || { echo "❌ index.html manquant"; exit 1; }
+          test -d entities && echo "✓ dossier entities/ présent" || { echo "❌ dossier entities/ manquant"; exit 1; }
+          test -d assets && echo "✓ dossier assets/ présent" || { echo "❌ dossier assets/ manquant"; exit 1; }
+
+      - name: Vérifier la fermeture des balises HTML
+        run: |
+          for f in *.html entities/*.html; do
+            grep -q "</html>" "$f" || { echo "❌ $f manque </html>"; exit 1; }
+          done
+          echo "✓ Toutes les pages HTML sont bien fermées"
+
+  deploy:
+    name: Déploiement production Vercel
+    needs: ci
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout du code
+        uses: actions/checkout@v4
+
+      - name: Installer Vercel CLI
+        run: npm i -g vercel@latest
+
+      - name: Déployer en production
+        run: vercel --prod --token ${{ secrets.VERCEL_TOKEN }}
